@@ -26,9 +26,9 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$plugin->version = 2026110900;
-$plugin->release = '8.12.0';
+$plugin->version = 2026121000;
+$plugin->release = '8.12.1';
 $plugin->requires = 2022112821.00;
 $plugin->component = 'tiny_wiris';
-$plugin->dependencies = ['filter_wiris' => 2026110900];
+$plugin->dependencies = ['filter_wiris' => 2026121000];
 $plugin->maturity = MATURITY_STABLE;
